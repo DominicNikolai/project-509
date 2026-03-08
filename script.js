@@ -326,8 +326,6 @@ document.body.addEventListener('pointermove', e => {
     rMinPx: config.proximityMin,
     rMaxPx: config.proximityMax,
     ease: gsap.parseEase(config.ease)
-    // ease: Easings.easeOutQuad, // try Easings.linear or .smoothstep too
-    // ease: Easings.linear,
   });
 
   // console.table(cells) // for demo
