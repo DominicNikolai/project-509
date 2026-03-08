@@ -37,16 +37,25 @@
     inset: 0;
     display: grid;
     place-items: center;
-    font-size: .875rem;
+    font-size: 0.875rem;
     font-family: monospace;
     transform: translateZ(0px);
-    color: color-mix(in hsl, currentColor, #0000 calc((1 - var(--proximity, 0)) * 80%));
-    background: hsl(calc(140 - (var(--proximity, 0) * 140)) 60% 50% / var(--proximity, 0));
-    transition: opacity 0.26s ease-out, transform 0.26s ease-out;
+    color: color-mix(
+      in hsl,
+      currentColor,
+      #0000 calc((1 - var(--proximity, 0)) * 80%)
+    );
+    background: hsl(
+      calc(140 - (var(--proximity, 0) * 140)) 60% 50% / var(--proximity, 0)
+    );
+    transition:
+      opacity 0.26s ease-out,
+      transform 0.26s ease-out;
   }
-  
+
   .corners {
-    background: repeating-linear-gradient(45deg,
+    background: repeating-linear-gradient(
+      45deg,
       hsl(210 0% 60% / 0.5) 0 1px,
       hsl(210 0% 60% / 0.1) 1px 10px
     );
@@ -73,7 +82,6 @@
     opacity: 0;
     transition: opacity 0.26s ease-out;
   }
-
 
   .cuboid div::after {
     content: '';
@@ -152,7 +160,7 @@
     left: 50%;
     translate: -200% -350%;
     transition: opacity 0.26s ease-out;
-    pointer-events: none;;
+    pointer-events: none;
 
     span {
       display: inline-block;
@@ -235,7 +243,11 @@
     rotate: -90deg x;
     opacity: 0;
     transition: opacity 0.26s ease-out;
-    font: 600 14px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+    font:
+      600 14px/1.2 ui-monospace,
+      SFMono-Regular,
+      Menlo,
+      monospace;
   }
 }
 
@@ -293,8 +305,9 @@
     display: grid;
     place-items: center;
     min-height: 100vh;
-    font-family: 'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue',
-      Helvetica, Arial, sans-serif, system-ui;
+    font-family:
+      'SF Pro Text', 'SF Pro Icons', 'AOS Icons', 'Helvetica Neue', Helvetica,
+      Arial, sans-serif, system-ui;
   }
 
   body::before {
@@ -304,11 +317,8 @@
     height: 100vh;
     width: 100vw;
     position: fixed;
-    background: linear-gradient(
-          90deg,
-          var(--line) 1px,
-          transparent 1px var(--size)
-        )
+    background:
+      linear-gradient(90deg, var(--line) 1px, transparent 1px var(--size))
         calc(var(--size) * 0.36) 50% / var(--size) var(--size),
       linear-gradient(var(--line) 1px, transparent 1px var(--size)) 0%
         calc(var(--size) * 0.32) / var(--size) var(--size);
